@@ -8,4 +8,5 @@ build:
   requirementsPath: requirements.txt
 
 run:
-  script: gunicorn --chdir backend --bind 0.0.0.0:$PORT app:app
+  command: gunicorn --chdir backend --bind 0.0.0.0:8080 app:app
+  containerPort: 8080
